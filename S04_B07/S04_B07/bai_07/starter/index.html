@@ -167,7 +167,7 @@
       <section id="tra-cuu">
         <h2>Tra cứu đơn hàng</h2>
         <p>Mã đơn gồm chữ MT và 6 chữ số, ghi trong tin nhắn xác nhận.</p>
-        <form>
+        <form action="/tra-cuu" method="get">
           <label for="ma-don">Mã đơn</label>
           <input
             type="text"
@@ -191,49 +191,42 @@
         <li>Thêu tên cần thêm 2 ngày làm việc.</li>
         <li>Đổi trả trong 7 ngày nếu ba lô còn nguyên nhãn.</li>
       </ul>
-      <span>Phí giao hàng theo tỉnh thành:</span>
+      <p>Phí giao hàng theo tỉnh thành:</p>
       <table>
         <thead>
           <tr>
             <th>Tỉnh thành</th>
             <th>Phí giao</th>
             <th>Thời gian giao</th>
-            <th></th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>Hà Nội</td>
-            <td rowspan="2">20.000 đồng</td>
+            <td>20.000 đồng</td>
             <td>1 ngày</td>
-            <td></td>
           </tr>
           <tr>
             <td>Hải Phòng</td>
+            <td rowspan="3">30.000 đồng</td>
             <td>2 ngày</td>
-            <td></td>
           </tr>
           <tr>
             <td>Huế</td>
-            <td rowspan="2">30.000 đồng</td>
             <td>3 ngày</td>
-            <td></td>
           </tr>
           <tr>
             <td>Đà Nẵng</td>
             <td>3 ngày</td>
-            <td></td>
           </tr>
           <tr>
             <td>Thành phố Hồ Chí Minh</td>
             <td rowspan="2">40.000 đồng</td>
             <td>4 ngày</td>
-            <td></td>
           </tr>
           <tr>
             <td>Cần Thơ</td>
             <td>4 ngày</td>
-            <td></td>
           </tr>
         </tbody>
         <tfoot>
